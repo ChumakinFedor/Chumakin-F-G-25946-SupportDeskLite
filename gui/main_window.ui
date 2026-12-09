@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>780</width>
+    <height>440</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>SupportDesk Lite</string>
+  </property>
+  <widget class="QWidget" name="central_widget">
+   <layout class="QVBoxLayout" name="main_layout">
+    <item>
+     <widget class="QTabWidget" name="sections">
+      <widget class="QWidget" name="tickets_page">
+       <attribute name="title">
+        <string>Заявки</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="tickets_layout">
+        <item>
+         <layout class="QHBoxLayout" name="tickets_actions"/>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="tickets_table"/>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="agents_page">
+       <attribute name="title">
+        <string>Исполнители</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="agents_layout">
+        <item>
+         <layout class="QHBoxLayout" name="agents_actions"/>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="agents_table"/>
+        </item>
+       </layout>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
