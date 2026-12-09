@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="(empty)"
+	tests="11"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname=""
+	time="2"
+	timestamp="2026-12-08T23:06:44"
+	>
+	<testcase name="BackendTest.PersistsManualAssignmentAndStatus" classname="BackendTest.PersistsManualAssignmentAndStatus" time="0.0244888" status="run">
+		<properties/>
+		<system-out>Note: Google Test filter = BackendTest.PersistsManualAssignmentAndStatus
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BackendTest
+[ RUN      ] BackendTest.PersistsManualAssignmentAndStatus
+[       OK ] BackendTest.PersistsManualAssignmentAndStatus (6 ms)
+[----------] 1 test from BackendTest (6 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (6 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="BackendTest.UsesStrategiesWithCurrentLoadAndMatchingSpecialization" classname="BackendTest.UsesStrategiesWithCurrentLoadAndMatchingSpecialization" time="0.0232346" status="run">
+		<properties/>
+		<system-out>Note: Google Test filter = BackendTest.UsesStrategiesWithCurrentLoadAndMatchingSpecialization
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BackendTest
+[ RUN      ] BackendTest.UsesStrategiesWithCurrentLoadAndMatchingSpecialization
+[       OK ] BackendTest.UsesStrategiesWithCurrentLoadAndMatchingSpecialization (2 ms)
+[----------] 1 test from BackendTest (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="BackendTest.ReportsOpeningErrorAndReleasesConnection" classname="BackendTest.ReportsOpeningErrorAndReleasesConnection" time="0.0205004" status="run">
+		<properties/>
+		<system-out>Note: Google Test filter = BackendTest.ReportsOpeningErrorAndReleasesConnection
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BackendTest
+[ RUN      ] BackendTest.ReportsOpeningErrorAndReleasesConnection
+[       OK ] BackendTest.ReportsOpeningErrorAndReleasesConnection (1 ms)
+[----------] 1 test from BackendTest (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="TicketTest.NewTicketPreservesTextAndRejectsInvalidFields" classname="TicketTest.NewTicketPreservesTextAndRejectsInvalidFields" time="0.0192401" status="run">
+		<properties/>
+		<system-out>Note: Google Test filter = TicketTest.NewTicketPreservesTextAndRejectsInvalidFields
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TicketTest
+[ RUN      ] TicketTest.NewTicketPreservesTextAndRejectsInvalidFields
+[       OK ] TicketTest.NewTicketPreservesTextAndRejectsInvalidFields (0 ms)
+[----------] 1 test from TicketTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="TicketTest.RestoresOnlyConsistentState" classname="TicketTest.RestoresOnlyConsistentState" time="0.0189" status="run">
+		<properties/>
+		<system-out>Note: Google Test filter = TicketTest.RestoresOnlyConsistentState
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TicketTest
+[ RUN      ] TicketTest.RestoresOnlyConsistentState
+[       OK ] TicketTest.RestoresOnlyConsistentState (0 ms)
+[----------] 1 test from TicketTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="TicketTest.AssignsOnceAndMovesOneStepAtATime" classname="TicketTest.AssignsOnceAndMovesOneStepAtATime" time="0.0190748" status="run">
+		<properties/>
+		<system-out>Note: Google Test filter = TicketTest.AssignsOnceAndMovesOneStepAtATime
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TicketTest
+[ RUN      ] TicketTest.AssignsOnceAndMovesOneStepAtATime
+[       OK ] TicketTest.AssignsOnceAndMovesOneStepAtATime (0 ms)
+[----------] 1 test from TicketTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="SupportAgentTest.PreservesNameAndValidatesFields" classname="SupportAgentTest.PreservesNameAndValidatesFields" time="0.0198982" status="run">
+		<properties/>
+		<system-out>Note: Google Test filter = SupportAgentTest.PreservesNameAndValidatesFields
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SupportAgentTest
+[ RUN      ] SupportAgentTest.PreservesNameAndValidatesFields
+[       OK ] SupportAgentTest.PreservesNameAndValidatesFields (0 ms)
+[----------] 1 test from SupportAgentTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="AssignmentRuleTest.DispatchesBothRulesAndResolvesTies" classname="AssignmentRuleTest.DispatchesBothRulesAndResolvesTies" time="0.0192809" status="run">
+		<properties/>
+		<system-out>Note: Google Test filter = AssignmentRuleTest.DispatchesBothRulesAndResolvesTies
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AssignmentRuleTest
+[ RUN      ] AssignmentRuleTest.DispatchesBothRulesAndResolvesTies
+[       OK ] AssignmentRuleTest.DispatchesBothRulesAndResolvesTies (0 ms)
+[----------] 1 test from AssignmentRuleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="GUI.Workflow" classname="GUI.Workflow" time="0.724157" status="run">
+		<properties/>
+		<system-out>********* Start testing of GuiTest *********
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (arm64-little_endian-lp64 shared (dynamic) release build; by Apple LLVM 17.0.0 (clang-1700.3.19.1)), macos 26.7.3
+PASS   : GuiTest::initTestCase()
+QWARN  : GuiTest::workflow() qt.qpa.fonts: Populating font family aliases took 58 ms. Replace uses of missing font family "Sans Serif" with one that exists to avoid this cost. 
+QWARN  : GuiTest::workflow() This plugin does not support propagateSizeHints()
+QWARN  : GuiTest::workflow() This plugin does not support propagateSizeHints()
+QWARN  : GuiTest::workflow() This plugin does not support propagateSizeHints()
+QWARN  : GuiTest::workflow() This plugin does not support propagateSizeHints()
+QWARN  : GuiTest::workflow() This plugin does not support propagateSizeHints()
+QWARN  : GuiTest::workflow() This plugin does not support propagateSizeHints()
+QWARN  : GuiTest::workflow() This plugin does not support propagateSizeHints()
+QWARN  : GuiTest::workflow() This plugin does not suppo...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="GUI.Refusals" classname="GUI.Refusals" time="0.198957" status="run">
+		<properties/>
+		<system-out>********* Start testing of GuiTest *********
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (arm64-little_endian-lp64 shared (dynamic) release build; by Apple LLVM 17.0.0 (clang-1700.3.19.1)), macos 26.7.3
+PASS   : GuiTest::initTestCase()
+QWARN  : GuiTest::refusals() qt.qpa.fonts: Populating font family aliases took 59 ms. Replace uses of missing font family "Sans Serif" with one that exists to avoid this cost. 
+QWARN  : GuiTest::refusals() This plugin does not support propagateSizeHints()
+QWARN  : GuiTest::refusals() This plugin does not support propagateSizeHints()
+QWARN  : GuiTest::refusals() This plugin does not support propagateSizeHints()
+QWARN  : GuiTest::refusals() This plugin does not support propagateSizeHints()
+QWARN  : GuiTest::refusals() This plugin does not support propagateSizeHints()
+QWARN  : GuiTest::refusals() This plugin does not support propagateSizeHints()
+QWARN  : GuiTest::refusals() This plugin does not support propagateSizeHints()
+QWARN  : GuiTest::refusals() This plugin does not suppo...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="GUI.Startup" classname="GUI.Startup" time="1.26817" status="run">
+		<properties/>
+		<system-out>********* Start testing of GuiTest *********
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (arm64-little_endian-lp64 shared (dynamic) release build; by Apple LLVM 17.0.0 (clang-1700.3.19.1)), macos 26.7.3
+PASS   : GuiTest::initTestCase()
+PASS   : GuiTest::startup()
+PASS   : GuiTest::cleanupTestCase()
+Totals: 3 passed, 0 failed, 0 skipped, 0 blacklisted, 1245ms
+********* Finished testing of GuiTest *********
+</system-out>
+	</testcase>
+</testsuite>
