@@ -9,6 +9,7 @@ if(MSVC)
     add_compile_options(/utf-8)
 endif()
 
+option(BUILD_TESTS "Build SupportDesk Lite tests" ON)
 find_package(Qt6 6.8 REQUIRED COMPONENTS Widgets Sql)
 
 add_library(lite_core STATIC
@@ -31,3 +32,8 @@ set(window_sources
 add_executable(supportdesklite MACOSX_BUNDLE gui/main.cpp ${window_sources})
 set_target_properties(supportdesklite PROPERTIES AUTOUIC ON)
 target_link_libraries(supportdesklite PRIVATE lite_core Qt6::Widgets)
+
+if(BUILD_TESTS)
+    enable_testing()
+    add_subdirectory(tests)
+endif()
