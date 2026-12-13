@@ -133,6 +133,10 @@ ctest --test-dir build/tests --output-on-failure
 
 Если CMake не находит Qt, добавьте к первой команде `-DQt6_ROOT="путь к комплекту Qt"`. Для сборки без тестов выполните `cmake -S . -B build/app -DBUILD_TESTS=OFF`, затем `cmake --build build/app`. В Visual Studio добавьте к команде сборки `--config Release`.
 
+## Документация Doxygen
+
+Установите Doxygen и Graphviz. Из корня проекта выполните `doxygen Doxyfile` и откройте `build/doxygen/html/index.html`. В справке описаны классы модели, сервис заявок и главное окно. Диаграмма наследования правил назначения доступна в разделе `Classes`.
+
 ## Тестирование и покрытие
 
 - [Тесты модели](tests/model_tests.cpp) проверяют данные заявки и исполнителя, переходы статусов и оба правила назначения.

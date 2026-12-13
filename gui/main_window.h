@@ -10,8 +10,14 @@ class QTableWidget;
 
 namespace supportdesk {
 
+/// Главное окно со списками заявок и исполнителей.
 class MainWindow : public QMainWindow {
 public:
+    /**
+     * @brief Создаёт окно и загружает данные в таблицы.
+     * @param service Сервис заявок, который должен существовать дольше окна.
+     * @param parent Родительский виджет или `nullptr`.
+     */
     explicit MainWindow(TicketService& service, QWidget* parent = nullptr);
 
 private:
